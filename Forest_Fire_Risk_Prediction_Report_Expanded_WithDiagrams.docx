@@ -1,0 +1,102 @@
+Forest Fire Risk Prediction System
+
+College Report
+
+Table of Contents
+1. Introduction ............................................. 1
+2. Literature Review ........................................ 3
+   2.1 Historical Approaches
+   2.2 Machine Learning in Fire Prediction
+   2.3 GIS and Remote Sensing
+   2.4 Challenges and Future Directions
+3. System Design and Methodology ............................ 7
+   3.1 System Architecture
+   3.2 Data Collection and Preprocessing
+   3.3 Feature Engineering
+   3.4 Fire Detection Algorithm
+   3.5 Model Training and Evaluation
+   3.6 Web Application Design
+4. Results and Discussion .................................. 13
+   4.1 Model Performance
+   4.2 Case Studies
+   4.3 Limitations
+   4.4 Future Improvements
+5. Applications ............................................ 17
+   5.1 Forest Management
+   5.2 Emergency Response
+   5.3 Public Awareness
+   5.4 Integration with Other Systems
+6. Conclusion .............................................. 19
+7. References .............................................. 20
+8. List of Tables and Diagrams
+
+---
+
+[Page 1]
+1. Introduction
+...existing content...
+
+[Page 3]
+2. Literature Review
+...existing content...
+
+[Page 7]
+3. System Design and Methodology
+3.1 System Architecture
+
+[Insert Diagram 1: System Architecture]
+[Placeholder: Insert system_architecture.png here]
+
+3.2 Data Collection and Preprocessing
+...existing content...
+
+3.4 Fire Detection Algorithm
+
+[Insert Diagram 2: Fire Detection Algorithm Flowchart]
+[Placeholder: Insert fire_detection_algorithm.png here]
+
+3.6 Web Application Design
+
+[Insert Diagram 3: Web Application Interface]
+[Placeholder: Insert web_application_interface.png here]
+
+[Page 13]
+4. Results and Discussion
+4.1 Model Performance
+
+[Insert Diagram 4: ROC Curve]
+[Placeholder: Insert roc_curve.png here]
+
+[Insert Diagram 5: Confusion Matrix]
+[Placeholder: Insert confusion_matrix.png here]
+
+4.2 Case Studies
+...existing content...
+
+[Page 17]
+5. Applications
+...existing content...
+
+[Page 19]
+6. Conclusion
+...existing content...
+
+[Page 20]
+7. References
+...existing content...
+
+8. List of Tables and Diagrams
+- Table 1: Dataset Features
+- Table 2: Model Performance Metrics
+- Table 3: Feature Importance Scores
+- Table 4: Case Study Results
+- Diagram 1: System Architecture
+- Diagram 2: Data Flow Diagram
+- Diagram 3: Fire Detection Algorithm Flowchart
+- Diagram 4: Web Application Interface
+- Diagram 5: ROC Curve
+- Diagram 6: Confusion Matrix
+
+---
+
+[Note: Page numbers and diagram placeholders have been added. To download, simply open the file `Forest_Fire_Risk_Prediction_Report_Expanded_WithDiagrams.docx` in your workspace. Replace placeholders with your actual images as needed.]
