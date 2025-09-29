@@ -13,3 +13,4 @@ The goal is to build a reliable model that can assist in early detection and ris
 
 
 # Forest-Fire
+# Forest-Fire
