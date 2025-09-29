@@ -11,10 +11,5 @@ The goal is to build a reliable model that can assist in early detection and ris
 - Incorporate geographical coordinates (latitude, longitude) for location-based risk prediction.
 - Evaluate the performance of different machine learning models to choose the best one.
 
-## Installation
 
-Follow these steps to set up the project on your local machine:
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Chidvi1804/Forest-Fire-Risk-Prediction-System.git
+# Forest-Fire
